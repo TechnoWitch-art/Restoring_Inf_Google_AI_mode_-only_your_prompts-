@@ -1,10 +1,8 @@
-# AI Mode Recovery Tool
+# <img src="icon.png" width="105" align="left" alt="AI Mode Recovery Tool"> AI Mode Recovery Tool
 
 **English** | [Русская версия](README.ru.md)
 
-<p align="center">
-  <img src="icon.png" width="120" alt="AI Mode Recovery Tool">
-</p>
+<br clear="left"/>
 
 ## ⬇️ Download (Windows, no Python required)
 
