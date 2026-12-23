@@ -1,0 +1,21 @@
+# Личные данные и результаты работы программы
+state.json
+recovered.txt
+seeds.txt
+
+# Файлы сборки PyInstaller
+build/
+dist/
+*.manifest
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Прочее
+.env
+*.log
