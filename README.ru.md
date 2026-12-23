@@ -1,7 +1,6 @@
-# AI Mode Recovery Tool
-<p align="center">
-  <img src="icon.png" width="120" alt="AI Mode Recovery Tool">
-</p>
+# <img src="icon.png" width="105" align="left" alt="AI Mode Recovery Tool"> AI Mode Recovery Tool
+
+<br clear="left"/>
 
 ## ⬇️ Скачать программу (Windows, Python не нужен)
 
